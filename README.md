@@ -15,3 +15,5 @@ https://www.boot.dev/u/double
 6. Go: Working directory for the course "Learn Golang"
 7. Ai-agent: Builds a tiny coding agent that can read files, edit code, run Python, and loop on feedback.
 8. Chirpy: Directory for Learn HTTP Servers in Go.
+9. Static Site Generator: Python program that takes raw content (markdown + images) and generates a static website (html + css)
+10. Observability: Working dir for "Learn logging and observability in Go" course.
